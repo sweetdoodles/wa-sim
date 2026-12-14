@@ -2,6 +2,8 @@
 
 Website simulasi chat bergaya WhatsApp iOS untuk keperluan video atau tugas. Isinya **satu file HTML** (`wa-sim.html`) tanpa backend, tanpa database, dan tanpa dependensi eksternal, jadi sangat mudah di-hosting.
 
+update
+
 ## Fitur
 
 - Tampilan WhatsApp iOS (dark/light), jam di setiap bubble, dan centang terkirim/terbaca
